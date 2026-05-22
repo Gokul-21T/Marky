@@ -1,0 +1,10 @@
+{
+  "name": "RentMap",
+  "description": "Discover and list nearby rental homes visually using an interactive location-based map with smart AI assistance, real-time messaging, and property validation.",
+  "requestFramePermissions": [
+    "android.permission.INTERNET",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_COARSE_LOCATION"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
